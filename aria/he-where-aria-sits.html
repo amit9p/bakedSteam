@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Where ARIA sits</title>
+<style>
+:root{--bg:#fcfcfb;--ink:#0b0b0b;--ink2:#52514e;--line:#d9d8d3;--he:#2a78d6;--hes:#e3eefb;--aria:#1baf7a;--arias:#dcf3ea;--nik:#eb6834;--niks:#fdeae1;--grey:#ecebe7}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#1a1a19;--ink:#f0efec;--ink2:#c3c2b7;--line:#3a3a38;--he:#3987e5;--hes:#1e2d40;--aria:#199e70;--arias:#1b3129;--nik:#d95926;--niks:#3d2a22;--grey:#2a2a28}}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 -apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.wrap{max-width:960px;margin:0 auto;padding:24px 16px 48px}
+h1{font-size:24px;margin:0 0 4px}h2{font-size:17px;margin:32px 0 8px}
+p{margin:6px 0;color:var(--ink2)}
+svg{width:100%;height:auto;display:block;margin-top:8px}
+.t{font-size:13px;fill:var(--ink)}.s{font-size:11.5px;fill:var(--ink2)}.b{font-size:14px;font-weight:700;fill:var(--ink)}
+.box{fill:var(--grey);stroke:var(--line)}.he{fill:var(--hes);stroke:var(--he);stroke-width:2}.ar{fill:var(--arias);stroke:var(--aria);stroke-width:2}.nk{fill:var(--niks);stroke:var(--nik);stroke-width:2}
+.arrow{stroke:var(--ink2);stroke-width:2;fill:none;marker-end:url(#m)}
+</style></head><body><div class="wrap">
+<h1>Where ARIA sits inside Cotiviti</h1>
+<p>Two pictures: the org (who owns what) and the data flow (what moves where). Health Enablement is a box in picture 1, not a step in picture 2.</p>
+
+<h2>1. The org — Health Enablement is a business unit</h2>
+<svg viewBox="0 0 960 330" role="img" aria-label="Cotiviti business units with Health Enablement expanded to show Risk Adjustment and Medical Record Coding, where ARIA sits">
+<defs><marker id="m" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#52514e"/></marker></defs>
+<rect x="380" y="10" width="200" height="40" rx="6" class="box"/><text x="480" y="35" text-anchor="middle" class="b">Cotiviti</text>
+<g><rect x="10" y="90" width="150" height="44" rx="6" class="box"/><text x="85" y="110" text-anchor="middle" class="t">Payment Accuracy</text><text x="85" y="125" text-anchor="middle" class="s">claims paid correctly?</text></g>
+<g><rect x="175" y="90" width="150" height="44" rx="6" class="box"/><text x="250" y="110" text-anchor="middle" class="t">RCA</text><text x="250" y="125" text-anchor="middle" class="s">COB, contract compliance</text></g>
+<g><rect x="340" y="90" width="150" height="44" rx="6" class="box"/><text x="415" y="110" text-anchor="middle" class="t">FWA</text><text x="415" y="125" text-anchor="middle" class="s">fraud, waste, abuse</text></g>
+<g><rect x="505" y="90" width="150" height="44" rx="6" class="box"/><text x="580" y="110" text-anchor="middle" class="t">Quality</text><text x="580" y="125" text-anchor="middle" class="s">Star ratings, gaps in care</text></g>
+<g><rect x="670" y="90" width="280" height="44" rx="6" class="he"/><text x="810" y="110" text-anchor="middle" class="b">Health Enablement (HE)</text><text x="810" y="125" text-anchor="middle" class="s">business unit — the one ARIA belongs to</text></g>
+<line x1="480" y1="50" x2="480" y2="70" stroke="var(--line)" stroke-width="2"/><line x1="85" y1="70" x2="810" y2="70" stroke="var(--line)" stroke-width="2"/>
+<line x1="85" y1="70" x2="85" y2="90" stroke="var(--line)" stroke-width="2"/><line x1="250" y1="70" x2="250" y2="90" stroke="var(--line)" stroke-width="2"/><line x1="415" y1="70" x2="415" y2="90" stroke="var(--line)" stroke-width="2"/><line x1="580" y1="70" x2="580" y2="90" stroke="var(--line)" stroke-width="2"/><line x1="810" y1="70" x2="810" y2="90" stroke="var(--line)" stroke-width="2"/>
+<!-- HE expanded -->
+<rect x="430" y="160" width="520" height="160" rx="8" fill="none" stroke="var(--he)" stroke-dasharray="5 4"/>
+<text x="440" y="180" class="s">inside HE — the Risk Adjustment product line (products side by side)</text>
+<line x1="810" y1="134" x2="810" y2="160" stroke="var(--he)" stroke-width="2"/>
+<g><rect x="445" y="195" width="150" height="44" rx="6" class="box"/><text x="520" y="215" text-anchor="middle" class="t">Record Retrieval</text><text x="520" y="230" text-anchor="middle" class="s">get charts from providers</text></g>
+<g><rect x="610" y="195" width="150" height="44" rx="6" class="box"/><text x="685" y="215" text-anchor="middle" class="t">Submissions</text><text x="685" y="230" text-anchor="middle" class="s">send codes to CMS</text></g>
+<g><rect x="775" y="195" width="165" height="110" rx="6" class="he"/><text x="857" y="215" text-anchor="middle" class="b">Medical Record Coding</text><text x="857" y="231" text-anchor="middle" class="s">the product · what's inside it:</text>
+<rect x="785" y="240" width="145" height="20" rx="4" class="box"/><text x="857" y="254" text-anchor="middle" class="s">CIS app + NLP (Binod)</text>
+<rect x="785" y="263" width="145" height="18" rx="4" class="box"/><text x="857" y="276" text-anchor="middle" class="s">certified coders</text>
+<rect x="785" y="284" width="145" height="18" rx="4" class="ar"/><text x="857" y="297" text-anchor="middle" class="s" style="font-size:10.5px">ARIA — Reva's AI + your hub</text></g>
+<text x="445" y="270" class="s">+ In-Home Assessments, Quality Intelligence…</text>
+</svg>
+<p>So "HE data" just means the charts, members, claims and coding results that flow through this business unit. ARIA doesn't own HE; ARIA is one tool inside one HE product.</p>
+
+<h2>2. The data flow — and where Nikhil's "unify dataflow" comes in</h2>
+<svg viewBox="0 0 960 310" role="img" aria-label="Data flow from health plan customers through CIS, ARIA hub and coders back to customers, with Nikhil's enterprise lakehouse pulling data from every product">
+<defs><marker id="m2" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#52514e"/></marker></defs>
+<g><rect x="10" y="90" width="130" height="60" rx="6" class="box"/><text x="75" y="115" text-anchor="middle" class="b">Customers</text><text x="75" y="132" text-anchor="middle" class="s">health plans send charts,</text><text x="75" y="145" text-anchor="middle" class="s">claims, member files</text></g>
+<path d="M140 120 L190 120" class="arrow" style="marker-end:url(#m2)"/>
+<g><rect x="195" y="90" width="140" height="60" rx="6" class="box"/><text x="265" y="115" text-anchor="middle" class="b">CIS + NLP</text><text x="265" y="132" text-anchor="middle" class="s">reads the chart, extracts</text><text x="265" y="145" text-anchor="middle" class="s">codes/entities → ZIP to S3</text></g>
+<path d="M335 120 L385 120" class="arrow" style="marker-end:url(#m2)"/>
+<g><rect x="390" y="75" width="190" height="90" rx="6" class="ar"/><text x="485" y="98" text-anchor="middle" class="b">ARIA data hub (you)</text><text x="485" y="115" text-anchor="middle" class="s">bronze → silver → gold</text><text x="485" y="130" text-anchor="middle" class="s">reference tables (CCDM, HCC, rules)</text><text x="485" y="145" text-anchor="middle" class="s">↕ Reva's AI components</text><text x="485" y="158" text-anchor="middle" class="s">determination + evidence out</text></g>
+<path d="M580 120 L630 120" class="arrow" style="marker-end:url(#m2)"/>
+<g><rect x="635" y="90" width="140" height="60" rx="6" class="box"/><text x="705" y="115" text-anchor="middle" class="b">Coder in CIS</text><text x="705" y="132" text-anchor="middle" class="s">accepts / rejects (CoPilot)</text><text x="705" y="145" text-anchor="middle" class="s">feedback back to hub</text></g>
+<path d="M775 120 L825 120" class="arrow" style="marker-end:url(#m2)"/>
+<g><rect x="830" y="90" width="120" height="60" rx="6" class="box"/><text x="890" y="115" text-anchor="middle" class="b">Back to customer</text><text x="890" y="132" text-anchor="middle" class="s">coded charts, CMS</text><text x="890" y="145" text-anchor="middle" class="s">submissions</text></g>
+<path d="M705 150 C705 200, 485 200, 485 165" class="arrow" style="marker-end:url(#m2)"/>
+<text x="600" y="192" text-anchor="middle" class="s">coder feedback</text>
+<!-- Nikhil -->
+<rect x="10" y="225" width="940" height="60" rx="8" class="nk"/>
+<text x="480" y="248" text-anchor="middle" class="b">Nikhil's enterprise ingestion + lakehouse (Edifecs → GDF standard model → lakehouse)</text>
+<text x="480" y="268" text-anchor="middle" class="s">wants ONE path for customer data in, and ONE copy of each product's data for analytics — across HE and the other business units. Yelena owns the GDF standard.</text>
+<path d="M75 150 L75 225" class="arrow" style="marker-end:url(#m2);stroke-dasharray:4 3"/>
+<path d="M265 150 L265 225" class="arrow" style="marker-end:url(#m2);stroke-dasharray:4 3"/>
+<path d="M485 165 L485 225" class="arrow" style="marker-end:url(#m2);stroke-dasharray:4 3"/>
+<path d="M890 150 L890 225" class="arrow" style="marker-end:url(#m2);stroke-dasharray:4 3"/>
+<text x="480" y="298" text-anchor="middle" class="s">dashed = where his platform could take over or copy data; the open question is whether ARIA's intake (CIS → hub) rides on his path or stays direct</text>
+</svg>
+<p><b>Your layer-4 / performance tables</b> live inside the green box: coder feedback joined with gold tells you how ARIA performs. That doesn't change. What tomorrow is about is the two dashed arrows on the left: does customer/CIS data reach you directly, or through Nikhil's standard path.</p>
+</div></body></html>
