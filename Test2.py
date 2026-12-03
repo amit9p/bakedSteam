@@ -1,19 +1,5 @@
-Yes, three runs would help. Open Surya's file (HE DataSpec_Comparison) for the first two and Yelena's for the third.
+Don't add or change any sheets; answer in chat only. List every tab. For each tab, give the table name and every column name with its type and whether it is required. Plain text tables.
 
-1. How much each product needs, per tab (Surya's file)
+For file 3, which is bigger, ask:
 
-For each tab whose title ends in "Inbound File Guideline Specification", count the total number of fields, and how many are marked X for each product: DxCG, Edifecs Retro, Cotiviti Retro, Suspecting, EM, QI, VBC. Also count how many fields have a value in the GDF 2.15 column and how many are blank. Give one summary table with tabs as rows.
-
-2. Where the products overlap (Surya's file)
-
-For the Member, Medical Claim Header, Medical Claim Service and Pharmacy Claim tabs, list the fields marked X by two or more products, with each product's own field name side by side. Then list fields marked by only one product, grouped by product. Keep the output as plain tables.
-
-3. What Yelena wants in silver (Yelena's file)
-
-From the QI tab, list every file where "Promote to Silver" is Y, with its description and comment. Then show the full text of the "Notes and Questions" tab.
-
-I ask for the Notes and Questions tab because your photo caught only its bottom half.
-
-Ask it for plain text or tables, then paste the text here if you can. Photos of long tables are hard for me to read accurately.
-
-With those three results I can draft the one-page product grouping proposal for Friday, and we will know how big the model really is.
+Don't add or change any sheets; answer in chat only. List every tab with its number of fields. Then give the full column list, with type and required flag, for MEMBER_IN, ENROLLMENT_IN, VISIT_IN, RX_IN and PROVIDER_
