@@ -9,5 +9,6 @@ Solid technical architect with good data platform depth and clear thinking. Meet
 Check the ratings against your own impression before you submit. If you want a different overall call, tell me and I'll adjust the text.
 
 
+
 -----
 Hands-on AI delivery is the main growth area. His experience so far is Claude Code automation and personal RAG and agent projects. The role calls for 2+ years of AI engineering (RAG, LangChain, LangGraph), so owning a production AI use case would close that gap. On management, his philosophy was strong. More concrete examples of performance reviews, coaching and difficult people conversations would round out his story. Quantifying results with baselines (e.g. the 40–50% improvements) would make his impact clearer. He would benefit from early AI project ownership and structured people-management support in the role
