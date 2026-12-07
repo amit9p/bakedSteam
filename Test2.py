@@ -1,3 +1,5 @@
+Merge A14:F14 and wrap the note so it runs across the table width.
+
 Add one new sheet named "Entity summary" and move it to the first position. Do not change any other sheet.
 Put this table in it starting at A1, with a bold header row, borders, wrapped text and sensible column widths:
 
