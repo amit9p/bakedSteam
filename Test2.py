@@ -1,6 +1,5 @@
 On the "Entity summary" sheet only. Keep the formatting. Do not change any other sheet.
-Member row: EM = "Yes on every claim (150 record: name, ID, DOB, gender, address); plus Member CSV for Marketplace (41 fields)".
-Member PCP row: EM = "Yes on claim (150_PCP_ID, PCP group)". Note = "Not marked for EM in the comparison sheet".
-Provider row: EM = "Yes on claim (100 record: billing provider name, ID, taxonomy, address)". Note = "Tab has no marks for any product".
-Medical claim header row: Note = "Biggest overlap. EM spec has 20I / 20P / 20D records (828 / 402 / 218 fields); sheet marks 71".
-Add a new row after Pharmacy claim: Claim payments and other payers (COB) | Yes (310 to 350 and 431 to 435; up to five payers) | To confirm | To confirm | No tab | Not in the comparison sheet.
+Member row: Note = "EM Member CSV v2.6 is not reflected in the comparison sheet". Tab in sheet = "Member".
+Enrollment row: EM = "Yes for Marketplace (Member CSV: plan ID, start/end dates, premium)". Note = "Confirm whether Marketplace clients only".
+Plan row: EM = "Plan ID and market type only (Member CSV)".
+Add a new row directly after the Member row: Member Address | Yes (6 marked; address also on the claim 150 record) | Not marked (0) | 0 / 0 | Member Address | QI has address fields in MEMBER_IN but the sheet does not mark them.
