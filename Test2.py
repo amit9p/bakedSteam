@@ -1,6 +1,3 @@
-Agreed, entity level first. I found QI_EM_DataGap_Comparison.pptx in the EM to Quality folder. It confirms your point: EM covers claims, but pharmacy, lab, member and enrollment need other sources. Shall I draft an entity-by-product table for tomorrow?
-Thanks, I have access now. The EM Data Model.url shortcut doesn't open for me. Could you paste the link?
-
-
-
-Sorry for the back and forth. That one is on the P&E site, which I can't access. Could you drop a copy of the PDF in the EM folder? No rush, it's not needed for tomorrow.
+Don't add or change any sheets. Answer in chat only.
+Each tab is one entity. Each product has a column with an X where it needs the field. Ignore the GDF tabs.
+For each entity tab, give me one table: total fields, and how many are marked for EM, for QI, for Edifecs Retro, for Cotiviti Retro.
