@@ -1,11 +1,19 @@
-Strengths (add this line)
-Strong answers to the Snowflake to Databricks integration scenario (discovery, data contract, config-driven mapping, secure sharing, PHI controls). Clear people-development approach (1:1s, growth plans, stretch ownership, knowledge sharing).
+Hi team,
 
-Areas for Development (final)
-Limited hands-on production AI experience so far (Claude Code automation and personal RAG projects), which is the main gap against the role's AI requirements. Results would also be stronger with clear baselines and metrics.
+With Cotiviti now becoming Structure Health, I'd like to confirm how this affects my H-1B.
 
-Overall thoughts (adjust)
-Strong technical architect with solid platform depth, clear communication and a thoughtful people approach. Meets the data engineering and leadership expectations; hands-on production AI is the main growth area and is coachable. I recommend moving forward.
+• Is the legal employer name or FEIN changing, or only the brand?
+• Does anything need to be filed for me, such as an amended petition?
+• Can I get a letter confirming the name change, to keep with my I-797 for travel and visa stamping?
 
+My H-1B transfer was filed in August 2026, receipt number IOE9819322306.
 
-  Hi Lauren, with the change to Structure Health, who should I contact about my H-1B? I'd like to confirm whether the legal employer name is changing and whether anything needs to be filed. Thanks, Amit
+Thanks,
+Amit Prasad
+Principal Data Engineer – AI
+
+A few notes before you send:
+
+• Check the receipt number against your I-797 before sending.
+• If you have travel planned, add one line with the dates so they treat it as urgent.
+• Send it from your work email.
