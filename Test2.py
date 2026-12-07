@@ -1,6 +1,2 @@
 Don't add or change any sheets. Answer in chat only.
-
-1. List every tab in this workbook with one line on what it holds and how many field rows it has.
-2. For the main layout tab, list all field names in order, with type, length and whether required, if those columns exist.
-3. Say what kind of data this file describes: member demographics, enrollment or coverage periods, plan, provider, or something else.
-4. Say whether the workbook states if this file is required or optional for Encounter Management.
+List every tab with one line on what record type it holds and how many field rows it has. Then list all field names in the "100" tab and the "150" tab, with type and length.
