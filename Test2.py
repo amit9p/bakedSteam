@@ -6,3 +6,6 @@ Limited hands-on production AI experience so far (Claude Code automation and per
 
 Overall thoughts (adjust)
 Strong technical architect with solid platform depth, clear communication and a thoughtful people approach. Meets the data engineering and leadership expectations; hands-on production AI is the main growth area and is coachable. I recommend moving forward.
+
+
+  Hi Lauren, with the change to Structure Health, who should I contact about my H-1B? I'd like to confirm whether the legal employer name is changing and whether anything needs to be filed. Thanks, Amit
