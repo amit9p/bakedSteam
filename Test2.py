@@ -1,1 +1,1 @@
-Agreed, entity level first. I found QI_EM_DataGap_Comparison.pptx in the EM to Quality folder. It confirms your point: EM covers claims, but pharmacy, lab, member and enrollment need other sources. I'll draft an entity-by-product table for tomorrow.
+Agreed, entity level first. I found QI_EM_DataGap_Comparison.pptx in the EM to Quality folder. It confirms your point: EM covers claims, but pharmacy, lab, member and enrollment need other sources. Shall I draft an entity-by-product table for tomorrow?
