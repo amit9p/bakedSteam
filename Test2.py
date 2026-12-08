@@ -1,3 +1,10 @@
+On the "Entity summary" sheet only. Do not clear any cells or ranges. Do not change any other sheet.
+1. In cell D26, replace the text with: Numbers 'marked'; first seven entities
+2. Set the fill colour of cells D5, D7 and D8 to the same light green used for the "Yes" cells. Do not change their text.
+Tell me the text of D5, D7, D8 and D26 after the change.
+
+
+
 Do not clear any cells or ranges. Do not delete or rewrite any cell text. Only set fill colour and font formatting on the existing cells, one step at a time, exactly as I asked. If a step would need clearing anything, skip it and tell me.
 
 On the "Entity summary" sheet only. Do not change any text except where stated. Do not change any other sheet.
