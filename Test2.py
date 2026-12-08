@@ -1,3 +1,2 @@
-On the "Entity summary" sheet only. Keep the formatting. Do not change anything else.
-Member PCP row: EM = "Yes on claim (150_PCP_ID, PCP group); 0 marked". QI = "Not marked (0)".
-Provider row: EM = "Yes on claim (100 record: billing provider name, ID, taxonomy, address); 0 marked". QI = "Yes, PROVIDER_IN; 0 marked". Retro = "0 / 0".
+Don't add or change any sheets. Answer in chat only.
+List every tab in this workbook. For each one give: the file name it describes, one line on what kind of data it holds, how many fields it has, and whether the file is required or optional if the workbook says so.
