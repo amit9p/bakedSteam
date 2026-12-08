@@ -6,7 +6,7 @@ I went through your comments and will update the page this week:
 
 • Tenets: agreed. I'll move the current eight to "Requirements" and rewrite the tenets as tie-breakers, folding in the trade-offs.
 • Lookup API: yes, it is a hub capability. I'll add the arrows from the policy tables and feedback + evals.
-• Rule transpiler: I'll add it to the components. Could you point me to a short description of it?
+• Rule transpiler: I'll add it to the components list, next to policy-to-logic.
 • "Copied by the hub": I'll reword. PRM owns the rules; the hub keeps a read-only nightly copy for audit and evaluation.
 
 I'll reply on each comment in the page once it's updated.
