@@ -1,3 +1,10 @@
+On the "Entity summary" sheet only. Do not change any text except where stated. Do not change any other sheet.
+In the EM, QI and Retro columns of the entity table (rows 2 to 21): fill cells that start with "Yes" light green; cells that start with "No" followed by a space, a bracket or nothing light red; cells that say "To confirm" or start with "Not marked", "0 / 0" or "Optional" light yellow; leave the rest unfilled.
+Make the header row of the entity table and the header row of the sources table dark blue with white bold text. Freeze the top row.
+In the sources table, change the "Used for" cell of the HE DataSpec_Comparison row to "Numbers 'marked'; first seven entities".
+
+
+
 On the "Entity summary" sheet only. Keep the formatting. Do not change any other sheet.
 
 1. Change these cells in the QI column:
