@@ -1,15 +1,21 @@
-Hi Jamison,
+Next step: send the email (have you sent it yet?)
 
-Yelena and I are working with Surya and Preston on a common data model for Health Enablement. We'd like a short intro to understand QI's data inputs.
+• To: support@equityshift.com
+• Cc: ginny.baranski@cotiviti.com
+• Subject: 83(b) election shows PAN instead of SSN – Amit Prasad, Class B grant
 
-Agenda:
+Hi,
 
-• What we are doing and why
-• QI's input files and current specs
-• How inputs vary by client
-• Who to follow up with on details
+My final Class B Award Letter (issued Dec 2, 2026) shows my Indian PAN in the "Taxpayer's Social Security Number" field of the 83(b) election (Exhibit C, page 13).
 
-Feel free to bring anyone from your team who knows the data inputs.
+This happened because the profile only asks for a tax ID based on citizenship. I am an Indian citizen, so it asked for my PAN. I am a US tax resident and have a US SSN, but My Profiles has no field for it. I checked again today.
+
+Could you please:
+
+1. Tell me how to add my SSN, and reissue the 83(b) form with it.
+2. Confirm who files the 83(b) with the IRS, me or the company, and by what date.
+
+The 30-day window ends around Dec 31, so this is time-sensitive.
 
 Thanks,
-Amit
+Amit Prasad
