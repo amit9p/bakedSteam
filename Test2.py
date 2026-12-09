@@ -1,4 +1,14 @@
-Sure Surya. I'll set up intro meetings with John and Jamison for Friday or Monday.
+Hi John,
+
+Yelena and I are working with Surya and Preston on a common data model for Health Enablement, starting with Encounter Management, Quality Intelligence and Retro Review.
+
+We'd like 30 minutes to understand EM's data inputs: the files you take in, the current specs, and how they vary by client. Please add anyone technical from your team.
+
+Thanks,
+Amit
+
+
+ure Surya. I'll set up intro meetings with John and Jamison for Friday or Monday.
 
 
 Hi Reva,
