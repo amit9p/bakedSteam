@@ -1,3 +1,6 @@
+Sure Surya. I'll set up intro meetings with John and Jamison for Friday or Monday.
+
+
 Hi Reva,
 
 Thanks for the feedback, and no worries on the timing.
