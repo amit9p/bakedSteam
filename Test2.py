@@ -1,11 +1,11 @@
-Hi John,
+Hi Jamison,
 
-Yelena and I are working with Surya and Preston on a common data model for Health Enablement. We'd like a short intro to understand EM's data inputs.
+Yelena and I are working with Surya and Preston on a common data model for Health Enablement. We'd like a short intro to understand QI's data inputs.
 
 Agenda:
 
 • What we are doing and why
-• EM's input files and current specs
+• QI's input files and current specs
 • How inputs vary by client
 • Who to follow up with on details
 
