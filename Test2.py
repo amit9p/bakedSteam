@@ -1,12 +1,3 @@
-Make only these changes. Do not clear or change any other cell. Keep all colours and formatting.
+Hi Yelena, the entity-by-product table is ready: [link]. See tabs "Entity summary v2" and "Entity detail". Could you take a look before tomorrow?
 
-On "Entity summary v2":
-1. Retro column, rows Member PCP, Medical claim header, Medical claim service line: change "Partial" to "Edifecs only".
-2. Retro column, row Enrollment: change "Partial" to "Dates only".
-3. QI column, row Survey sample (QHP): change "Partial" to "Survey clients only".
-4. Replace the note line under the table with: "Short status only. Counts and source files are on the Entity detail tab. Draft, not confirmed with product owners."
-
-On "Entity detail":
-5. Row Medical claim service line / EM: set "Where in the file" to "40I / 40P / 40D records" and "Fields in spec" to "180 / 375 / 360".
-
-Tell me in chat which cells you changed.
+For the EM call I'll open with a short overview, then hand over to you for the data questions. Does that work?
