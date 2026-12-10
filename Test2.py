@@ -1,3 +1,1 @@
-Hi Yelena, the entity-by-product table is ready: [link]. See tabs "Entity summary v2" and "Entity detail". Could you take a look before tomorrow?
-
-For the EM call I'll open with a short overview, then hand over to you for the data questions. Does that work?
+Thanks Yelena. Agreed on LOBs. It fits what I found: EM's Member CSV is for ACA only. I'll add a LOB row per product to the summary, and we can confirm EM's with John tomorrow. Are you OK taking the data questions on the call?
