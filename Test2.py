@@ -1,16 +1,7 @@
-Thanks Yelena, very helpful. Agreed on the approach: one LOB first, then the minimum data for Retro and QI and the gaps. I'll add chart review to the table as "to confirm". Let's go through it at 12:30.
-Make only these changes on "Entity summary v2". Do not clear any cells. Do not insert or move any rows. Do not change "Entity detail".
+Make only these changes on "Entity summary v2". Do not clear any cells. Change only the Note column for these three rows, found by entity name.
 
-1. Row 23 is empty. Write a new entity row there:
-- A23: Chart review
-- B23: To confirm (yellow fill, same as the other "To confirm" cells)
-- C23: To confirm (yellow fill)
-- D23: To confirm (yellow fill)
-- E23: No tab
-- F23: From Yelena: EM may take chart review data to add corrected diagnoses. To confirm with product owner.
-Use the same font and borders as row 22.
-
-2. Cell A24 (the note line): replace the text with:
-"Short status only. 'Yes' means the product takes this kind of data, not that it meets the product's minimum requirement. Counts and source files are on the Entity detail tab. Draft, not confirmed with product owners."
+1. Row "Medical claim header": add to the end of the existing note: " Includes dental (20D)."
+2. Row "Medical claim service line": set the note to: "EM spec has 40I / 40P / 40D records. Includes dental (40D)."
+3. Row "Claim payments and other payers (COB)": replace the note with: "Not in the comparison sheet. From the claim file, other payer records. 835 payment file: from Yelena, to confirm with product owner."
 
 Tell me in chat which cells you changed.
