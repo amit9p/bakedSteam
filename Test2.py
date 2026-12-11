@@ -1,1 +1,1 @@
-Build better: On the Health Enablement common data model, my analysis is at entity level today. I want to take it to field level and build a model that several products can share, instead of one layout per product. I will do this by working through the product specs with the product teams and validating each step with them.
+Successful Performance. I joined in September and am meeting the expectations set for my first months.
