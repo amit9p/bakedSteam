@@ -1,10 +1,7 @@
-Make one slide, title: "Health Enablement common data model: the idea".
+Change only the "Planned" panel and nothing else on the slide.
 
-Two panels side by side.
+1. Change the arrow label "once" to "feeds as today".
+2. Replace the caption under the Planned panel with:
+"Nothing changes for the client or for the products. Client feeds come in as they do today, and each product still gets the file it takes today. The common model sits in between."
 
-Left panel, heading "Today": one box "Health plan client" on the left, three boxes on the right: "Encounter Management", "Quality Intelligence", "Retro Review". Three arrows from the client, one to each product, labelled "EM layout", "QI layout", "Retro layout". Caption: "The client sends its data separately for each product, each time in that product's own layout."
-
-Right panel, heading "Planned": box "Health plan client", arrow labelled "once" to a blue box "Common data model", then three arrows to the same three product boxes, labelled "same files as today". Caption: "The client sends its data once. Each product still gets the file it takes today, so products do not change."
-
-Bottom line: "What we need from each product team: confirm what data the product takes in today."
-Small footer: "Draft for discussion". Simple, clean, no clip art.
+Keep all boxes, positions, fonts and colours as they are.
