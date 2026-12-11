@@ -67,3 +67,32 @@ Do not say
 • "The client sends data in EM's layout." We don't know that yet.
 • "Bronze, silver, gold" or "lakehouse".
 • "EM has no pharmacy or lab." Say "we did not find it in the two specs."
+
+
+
+
+
+=====
+If he asks "but why, what problem does it solve?"
+
+"Three things.
+
+One, when a client uses more than one product, the same data is handled several times, in different layouts. We want to do that work once.
+
+Two, products need each other's data. For example, there is already work on using EM data for Quality. A common model makes that kind of sharing much easier.
+
+Three, bringing on a new client or a new product should get faster, because the mapping to the common model already exists."
+
+If he asks "what does it mean for EM?"
+
+"Nothing changes for EM right now. We are only in analysis. EM would keep getting data in the layout it uses today. All we need at this stage is to understand what EM takes in."
+
+If he still does not follow
+
+Go back to the slide and point: "Left is three separate pipes. Right is one pipe in, then out to each product. We are designing the box in the middle."
+
+If he pushes on strategy or priorities
+
+Don't defend it yourself. Say: "That is a fair question. Surya and Nikhil are leading the direction, and I can set up a follow-up with them. Today I mainly want to learn how EM's data works."
+
+That last line matters. Your job in this call is to gather information, not to sell the project. If John is sceptical, note what he says and pass it to Surya. His doubts are useful input too.
