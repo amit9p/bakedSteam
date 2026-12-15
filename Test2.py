@@ -1,1 +1,1 @@
-Hi Surya, Nikhil. Yelena is out this week and I'm still going through the EM and QI material. Shall we skip today's sync? I'll send a written update instead. Happy to join if you'd prefer to meet.
+Thanks Nikhil. Fine with me to skip today. I'm going through the EM and QI material and the documents you both shared, and I'll send a short written update this week.
