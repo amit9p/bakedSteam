@@ -1,14 +1,11 @@
-Hi John, thanks again for the walkthrough last week, it was very helpful. A few follow-ups when you get a chance:
+Hi Surya,
 
-Could you share a sample claims CSV file and a sample member CSV file? Test or de-identified data is fine.
-You mentioned a lighter layout used for Retro chart review. Could you share that as well?
-Who on your team should we contact for field-level questions?
+Setting up the catch-up we spoke about. I'll send a short written summary before the call. I'd like to cover:
 
-And three quick questions:
-
-How do clients send the files to EM today (SFTP or something else), and where do they land before EM picks them up?
-If a client has more than one line of business, do they send one claims file or a separate file for each?
-For Medicare and Medicaid, is the member information on the claim all EM uses, or is there a separate member or eligibility feed like the member CSV for ACA?
+• What we learned from the EM and QI intro calls
+• Proposed next steps, including which line of business to start with
+• A few questions on how the common data model fits with CDX
+• Open items where I need your guidance
 
 Thanks,
 Amit
