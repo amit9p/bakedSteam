@@ -1,1 +1,1 @@
-Thanks Preston, a Retro contact would help a lot. On EH, Jamison mentioned on our call that it has very few customers today and suggested starting with QI, in case that is useful for your question.
+Hi Sneha, Preston suggested I reach out to you. We are working on a common data model for the Health Enablement products and have had intro calls with the EM and QI teams. I'd like to set up a similar 30 minute call with you for Retro, mainly to understand what data Retro takes in from clients and in what layout. Would sometime on Dec 22 or 23 work, or is early January better?
