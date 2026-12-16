@@ -1,1 +1,1 @@
-Hi Sneha, Preston suggested I reach out to you. We are working on a common data model for the Health Enablement products and have had intro calls with the EM and QI teams. I'd like to set up a similar 30 minute call with you for Retro, mainly to understand what data Retro takes in from clients and in what layout. Would sometime on Dec 22 or 23 work, or is early January better?
+That works, thank you Sneha. Just to confirm, is that 2 PM Eastern? I'll send the invite. Please feel free to forward it to anyone from your team who should join.
