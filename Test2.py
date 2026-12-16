@@ -1,25 +1,14 @@
-Title: HE Common Data Model : intro (Retro Review)
+Hi John, thanks again for the walkthrough last week, it was very helpful. A few follow-ups when you get a chance:
 
-When: Wed Dec 23, 30 minutes, Teams. Set the time once Sneha confirms the zone: if she meant 2 PM Eastern, it is 1:00–1:30 PM Central for you.
+Could you share a sample claims CSV file and a sample member CSV file? Test or de-identified data is fine.
+You mentioned a lighter layout used for Retro chart review. Could you share that as well?
+Who on your team should we contact for field-level questions?
 
-Required: Sneha Kalakonda, Yelena
+And three quick questions:
 
-Optional: Surya, Nikhil, Preston
-
-Body:
-
-Hi Sneha,
-
-Thanks for making time. We are working on a common data model for the Health Enablement products, so that client data can be brought in once and reused across products. We have had similar intro calls with the EM and QI teams.
-
-For this call we would like to understand:
-
-• What data Retro Review takes in from clients, and in what files and layouts
-• The current input specs, if you can share them
-• How the inputs vary by client or line of business
-• Who to follow up with on field-level details
-
-Please feel free to bring anyone from your team who knows the data inputs.
+How do clients send the files to EM today (SFTP or something else), and where do they land before EM picks them up?
+If a client has more than one line of business, do they send one claims file or a separate file for each?
+For Medicare and Medicaid, is the member information on the claim all EM uses, or is there a separate member or eligibility feed like the member CSV for ACA?
 
 Thanks,
 Amit
