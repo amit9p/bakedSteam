@@ -1,44 +1,41 @@
-Subject: HE common data model: EM and QI findings and next steps
+Subject: HE common data model - update on EM and QI
 
 Hi Surya, Nikhil,
 
-Summary: the intro calls with EM and QI are done. Both point to Medicare as the place to start, and I'd like your direction on four points at the end.
+Sharing where we are after the intro calls with John (EM, Dec 11) and Jamison (QI, Dec 14). I also have a few questions at the end where I need your input.
 
-Encounter Management (John Wilhelm, Dec 11)
+EM
 
-One claims layout for all lines of business: a flat CSV, which is a flattened 837. Most clients use it. A few send 837, which the services team converts, and a couple send the Edifecs XML format.
-There is also a separate member file (CSV), which only ACA (Marketplace) clients send.
-Lines of business: Medicare Advantage (largest), ACA, and Medicaid (most complex, about 40 states).
-John suggests starting with Medicare. His rough estimate is that about 60% of the fields in the claims layout are really needed.
-Each client has its own install, and the largest clients run it on their own servers.
+One claims layout for all LOBs. It is a flat CSV (flattened 837) and most clients send that. A few send 837 and the services team converts it. A couple send the Edifecs XML.
+Separate member file (CSV), only for ACA / Marketplace clients.
+LOBs are Medicare Advantage (biggest), ACA and Medicaid. Medicaid is the most complex, around 40 states.
+John suggested we start with Medicare. He also said roughly 60% of the fields in the claims layout are really needed.
+Each client has its own install. The biggest clients run it on their own servers.
 
-Quality Intelligence (Jamison Gillitzer, Dec 14)
+QI
 
-Clients send flat files in QI's own layouts by FTP. The spec defines 31 input files, and roughly 10 are needed for every run.
-QI serves Medicare, Medicaid, commercial and exchange.
-QI shares its engine with Star Intelligence and Engagement Hub, and has far more customers than either. Jamison suggests starting with QI and the HEDIS measures.
-His view: the QI layout is stable. The value of a common model is for clients who buy more than one product.
+Clients send flat files in QI's layouts over FTP. There are 31 input files in the spec, around 10 are needed for every run.
+QI covers Medicare, Medicaid, commercial and exchange.
+Same engine as Star Intelligence and Engagement Hub, but QI has far more customers. Jamison suggested starting with QI and HEDIS.
+He feels the QI layout is already stable. The benefit of a common model is mainly for clients who have more than one product.
 
-What this means
-
-Members and claims go to both products today, in two different layouts. Each product also needs some data the other does not.
-Medicare Advantage is the line of business both products serve at scale.
+So the overlap is members and claims, which go to both products today in two different layouts. Medicare Advantage is common to both, so it looks like the right place to start.
 
 Next steps
 
-Retro Review intro call with Sneha Kalakonda, Dec 23.
-Intro calls for the two products added in RS's note yesterday: Pre-Visit (Wendy Nguyen) and Engagement Hub (Tuan Pham).
-Field-level comparison for EM and QI, starting with Medicare. First draft of the core entities (member, enrollment, claims, provider) by mid January.
-After that, a reference build in Databricks for the core entities, using test files generated from the specs so we are not blocked while waiting for sample files.
+Retro intro call with Sneha on Dec 23.
+Intro calls for Pre-Visit (Wendy) and Engagement Hub (Tuan), which RS added yesterday.
+Field-level comparison for EM and QI, Medicare first. I am targeting a first draft of the main entities (member, enrollment, claims, provider) by mid Jan.
+After that, the reference build as we discussed at kickoff. I can generate test files from the specs so we don't have to wait for samples.
 
-Where I need your direction
+Questions for you
 
-Is Medicare first agreed?
-RS's list now has five products. Do we still start with EM, QI and Retro, and bring in Pre-Visit and Engagement Hub after?
-How the common model should fit with CDX, and who owns the mappings once the model is defined.
-How to treat EM clients that run on their own servers, since their data does not come to us.
+Are we good to start with Medicare?
+RS's list has five products now. Do we still start with EM, QI and Retro and take the other two later?
+How does the common model fit with CDX? Once our reference build is working, does the CDX team take it forward from there?
+For EM clients on their own servers the data does not come to us. How should we treat them?
 
-Yelena is back on Dec 22. Happy to go through any of this on our call today, Surya.
+Yelena is back on the 22nd. Surya, we can go over this on our call today.
 
 Thanks,
 Amit
