@@ -2,7 +2,7 @@ Subject: HE common data model: EM and QI findings and next steps
 
 Hi Surya, Nikhil,
 
-Summary: the intro calls with EM and QI are done. Both point to Medicare as the place to start, and I'd like your direction on three points at the end.
+Summary: the intro calls with EM and QI are done. Both point to Medicare as the place to start, and I'd like your direction on four points at the end.
 
 Encounter Management (John Wilhelm, Dec 11)
 
@@ -27,12 +27,14 @@ Medicare Advantage is the line of business both products serve at scale.
 Next steps
 
 Retro Review intro call with Sneha Kalakonda, Dec 23.
+Intro calls for the two products added in RS's note yesterday: Pre-Visit (Wendy Nguyen) and Engagement Hub (Tuan Pham).
 Field-level comparison for EM and QI, starting with Medicare. First draft of the core entities (member, enrollment, claims, provider) by mid January.
 After that, a reference build in Databricks for the core entities, using test files generated from the specs so we are not blocked while waiting for sample files.
 
 Where I need your direction
 
 Is Medicare first agreed?
+RS's list now has five products. Do we still start with EM, QI and Retro, and bring in Pre-Visit and Engagement Hub after?
 How the common model should fit with CDX, and who owns the mappings once the model is defined.
 How to treat EM clients that run on their own servers, since their data does not come to us.
 
