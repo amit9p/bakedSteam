@@ -1,28 +1,7 @@
-Step 0. Set up (10 minutes)
+Step 1. Member CSV file
 
-1. On the office laptop, create a folder named HE_Analysis.
-2. Inside it, create three folders:
-   ◦ 01_specs_copies
-   ◦ 02_catalog
-   ◦ 03_analysis
-3. Copy these three files into 01_specs_copies. Copy, don't move, and don't work on the SharePoint originals.
-   ◦ Member_CSV_Layout_v2.6 (EM member spec)
-   ◦ CSV_Medical_with_Dental_1.5.3.41 (EM claims spec)
-   ◦ The QI input spec Excel file
-4. If the folder is in OneDrive, turn AutoSave off when you open each copy. Or keep the folder on the local disk.
-5. Open one of the copies and check that Claude in Excel opens.
-
-Steps 1 to 5 are unchanged from my last message. I added one small line to step 1: save each spec copy after its run.
-
-The complete version is in your folder as claude_output\aria\he-overlap-analysis-one-day-steps.md, and in Project-ARIA. It also shows in the chat sidebar.
-
-
----------
-
-Step 1. Catalog the three specs (3 runs, about 1 hour)
-
-Open each spec copy, paste this prompt, and change only the three values.
-
+1. Open Member_CSV_Layout_v2.6 from 01_specs_copies. (You have this open now.)
+2. Paste this prompt and send.
 This workbook is an input file specification. I want a clean catalog of its fields.
 
 Add one new sheet named "catalog". Do not change, clear or delete any existing sheet.
@@ -31,33 +10,96 @@ Put one row per field, with these columns in this order:
 product, file_or_record, field_name, description, data_type, length, format, required, code_values, lob_applicability, entity, source_sheet, source_row
 
 Values for this run:
-- product = [PRODUCT]
-- lob_applicability = [LOB]
-- Read the fields from: [SHEETS]
-- file_or_record = the name of the file or record type the field belongs to, as the spec names it.
+- product = EM
+- lob_applicability = ACA
+- Read the fields from: all sheets that define fields (Layout, the header and trailer sheets). Skip the CSV sample sheet.
+- file_or_record = Member CSV, followed by the record name if the sheet is a header or trailer record.
 
 Rules:
 - Copy field_name, description, data_type, length and format exactly as written. Do not reword.
+- In this spec: "Usage" is the required column, "Comments" is the description, and "Sample/Valid Values" holds the format and code values. Use the "Category" column to help choose the entity.
+- code_values = the allowed values if the spec lists them, otherwise blank.
+- entity = one of: member, enrollment, claim header, claim line, diagnosis, procedure, provider, payer, pharmacy, lab, control, other. Choose from the meaning of the field.
+- If something is not stated in the spec, leave the cell blank. Do not guess.
+
+When done, tell me how many rows you wrote per file_or_record, and list any fields you were unsure about.
+3. Check: a sheet "catalog" exists, with about 41 rows for the main layout. Compare three fields with the Layout sheet.
+4. Save with Ctrl+S. Close the file.
+
+Step 2. Claims file
+
+1. Open CSV_Medical_with_Dental_1.5.3.41 from 01_specs_copies.
+2. Open Claude. Start a fresh chat.
+3. Paste this prompt and send.
+This workbook is an input file specification. I want a clean catalog of its fields.
+
+Add one new sheet named "catalog". Do not change, clear or delete any existing sheet.
+
+Put one row per field, with these columns in this order:
+product, file_or_record, field_name, description, data_type, length, format, required, code_values, lob_applicability, entity, source_sheet, source_row
+
+Values for this run:
+- product = EM
+- lob_applicability = all
+- Read the fields from: every sheet that defines the fields of a record type. Skip cover, change history, instruction and sample sheets.
+- file_or_record = the record type the field belongs to, as the spec names it (for example the record number and name).
+
+Rules:
+- Copy field_name, description, data_type, length and format exactly as written. Do not reword.
+- The column names in this spec may differ from mine. Map them by meaning, and tell me which spec column you used for each of my columns.
+- required = as the spec says.
+- code_values = the allowed values if the spec lists them, otherwise blank.
+- entity = one of: member, enrollment, claim header, claim line, diagnosis, procedure, provider, payer, pharmacy, lab, control, other. Choose from the meaning of the field.
+- If something is not stated in the spec, leave the cell blank. Do not guess.
+
+When done, tell me how many rows you wrote per file_or_record, which sheets you skipped, and list any fields you were unsure about.
+4. Check: the row count per record type looks right. Compare three fields with the original.
+5. Save. Close the file.
+
+Step 3. QI file
+
+1. Open MY 2025 Quality Engine Input Specifications V3 (the Excel one) from 01_specs_copies.
+2. Open Claude. Start a fresh chat.
+3. Paste this prompt and send.
+This workbook is an input file specification. I want a clean catalog of its fields.
+
+Add one new sheet named "catalog". Do not change, clear or delete any existing sheet.
+
+Put one row per field, with these columns in this order:
+product, file_or_record, field_name, description, data_type, length, format, required, code_values, lob_applicability, entity, source_sheet, source_row
+
+Values for this run:
+- product = QI
+- lob_applicability = all
+- Read the fields from only these input files: MEMBER_IN, ENROLLMENT_IN, VISIT_IN, PROVIDER_IN, PROV_PRAC_TYPE_IN. If a sheet name is slightly different, use the closest match and tell me.
+- file_or_record = the input file name, for example MEMBER_IN.
+
+Rules:
+- Copy field_name, description, data_type, length and format exactly as written. Do not reword.
+- The column names in this spec may differ from mine. Map them by meaning, and tell me which spec column you used for each of my columns.
 - required = as the spec says.
 - code_values = the allowed values if the spec lists them, otherwise blank.
 - entity = one of: member, enrollment, claim header, claim line, diagnosis, procedure, provider, payer, pharmacy, lab, control, other. Choose from the meaning of the field.
 - If something is not stated in the spec, leave the cell blank. Do not guess.
 
 When done, tell me how many rows you wrote per file_or_record, and list any fields you were unsure about.
-Run 	Spec 	PRODUCT 	LOB 	SHEETS
-1 	EM member spec 	EM 	ACA 	all sheets
-2 	EM claims spec 	EM 	all 	all record layout sheets
-3 	QI spec 	QI 	all 	MEMBER_IN, ENROLLMENT_IN, VISIT_IN, PROVIDER_IN, PROV_PRAC_TYPE_IN
+4. Check: five file names appear in the file_or_record column. Compare three fields with the original.
+5. Save.
 
-Check each run: row counts look right (run 1 = 41), and three random fields match the original.
+Step 4. Put the three catalogs in one new workbook (by hand, no prompt)
 
-Step 2. Put the three catalogs in one workbook (10 minutes)
+1. In Excel: File, New, Blank workbook. Save it as HE_Spec_Catalog_v0.1.xlsx in 02_catalog. Keep it open.
+2. Open the member CSV copy. Right-click the "catalog" tab, then Move or Copy. In "To book" choose HE_Spec_Catalog_v0.1.xlsx. Tick "Create a copy". OK.
+3. In the new workbook, rename that tab to cat_em_member.
+4. Do the same from the claims copy. Rename the tab to cat_em_claims.
+5. Do the same from the QI copy. Rename the tab to cat_qi.
+6. Save the new workbook. Close the three spec files.
 
-1. Create a new workbook HE_Spec_Catalog_v0.1.xlsx in 02_catalog.
-2. In each spec, right-click the "catalog" sheet, choose Move or Copy, pick the new workbook, and tick "Create a copy".
-3. Rename them cat_em_member, cat_em_claims, cat_qi.
+From here on, everything happens in HE_Spec_Catalog_v0.1.xlsx.
 
-Step 3. Combine and make the entity grid (run 4)
+Step 5. Combine and entity grid
+
+Open Claude in the new workbook. Paste and send.
 
 This workbook has three sheets, cat_em_member, cat_em_claims and cat_qi, with the same columns.
 
@@ -68,11 +110,9 @@ This workbook has three sheets, cat_em_member, cat_em_claims and cat_qi, with th
 
 Do not change the three cat_ sheets.
 
-Step 4. Field matching, the detail page (run 5, repeated per group)
+Step 6. Field matching: member and enrollment
 
-Run this three times. Change the entity list each time: first member, enrollment, then claim header, claim line, diagnosis, procedure, then provider.
-
-Use "catalog_all". Work only on rows where entity is one of: [ENTITY LIST].
+Use "catalog_all". Work only on rows where entity is one of: member, enrollment.
 
 Write to a sheet named "field_detail". Create it if it does not exist. If it exists, add rows below the existing ones. Do not change other sheets.
 
@@ -88,7 +128,45 @@ entity, common_name, status, EM file_or_record, EM field_name, QI file, QI field
 
 When done, give me the counts of Common, EM only and QI only per entity.
 
-Step 5. The overview page (run 6)
+Step 7. Field matching: claims
+
+Use "catalog_all". Work only on rows where entity is one of: claim header, claim line, diagnosis, procedure.
+
+Write to the sheet named "field_detail". Add rows below the existing ones. Do not change the rows already there, and do not change other sheets.
+
+One row per field or matched pair, with these columns:
+entity, common_name, status, EM file_or_record, EM field_name, QI file, QI field_name, difference, confidence, reason
+
+- status = Common (EM and QI both carry this information), EM only, or QI only.
+- Match on meaning, using the description, not only the name.
+- common_name = a plain name, for example claim_id or service_from_date.
+- difference = what differs between the two: format, length, code values, required flag. Blank if none.
+- confidence = high, medium or low. If unsure, still list the pair, mark it low and say why in reason.
+- Every row of catalog_all for these entities must appear exactly once. Do not invent fields.
+
+When done, give me the counts of Common, EM only and QI only per entity.
+
+Step 8. Field matching: provider and the rest
+
+Use "catalog_all". Work only on rows whose entity is NOT one of: member, enrollment, claim header, claim line, diagnosis, procedure. That means provider, payer, pharmacy, lab, control and other.
+
+Write to the sheet named "field_detail". Add rows below the existing ones. Do not change the rows already there, and do not change other sheets.
+
+One row per field or matched pair, with these columns:
+entity, common_name, status, EM file_or_record, EM field_name, QI file, QI field_name, difference, confidence, reason
+
+- status = Common (EM and QI both carry this information), EM only, or QI only.
+- Match on meaning, using the description, not only the name.
+- common_name = a plain name, for example provider_npi.
+- difference = what differs between the two: format, length, code values, required flag. Blank if none.
+- confidence = high, medium or low. If unsure, still list the pair, mark it low and say why in reason.
+- Every row of catalog_all for these entities must appear exactly once. Do not invent fields.
+
+When done, give me the counts of Common, EM only and QI only per entity.
+
+After steps 6 to 8, filter field_detail on confidence = medium or low and read those rows.
+
+Step 9. Overview page
 
 Add a sheet named "overview". Do not change other sheets.
 
@@ -98,22 +176,12 @@ Add a sheet named "overview". Do not change other sheets.
 3. A stacked bar chart from the table: one bar per entity, three parts (Common, EM only, QI only).
 4. Under the chart, list the QI only fields grouped by QI file, with a count per file.
 
-That last list is the delta: what an EM client would still have to send to use QI.
+Save. That workbook is your analysis: overview is the summary page and field_detail is the detail page.
 
-What you have at the end of today
+If something goes wrong
 
-One workbook with: catalog_all, entity_grid, field_detail (the detail page) and overview (the numbers and chart).
+• Claude asks to clear or overwrite a range: say no, and tell it "Do not clear anything. Only add."
+• A run stops halfway: tell it "Continue from where you stopped. Do not repeat rows already written."
+• Row counts look too low: ask "Which sheets and rows did you read? Which did you skip?"
 
-How to showcase it
-
-1. Open overview. Say: "Across EM and QI, this share of fields is common, this much is EM only, this much is QI only."
-2. Point at one entity, say member, and switch to field_detail filtered on member. Show one matched pair with a difference in format. That is Surya's "a and a prime".
-3. Go back to the QI only list. Say: "An EM client adding QI would send only this."
-4. Close with: "This is a first pass from the specs. Yelena is reviewing the matches."
-
-Two things to keep in mind
-
-• The matches are Claude's draft. Review the low and medium rows yourself before showing anyone, and label the workbook "draft" until Yelena has looked.
-• The EM member CSV is ACA only. For Medicare Advantage, EM gets member details from the member record on the claim. So expect the member overlap for Medicare to come from that record, not from the member CSV. The lob_applicability column keeps this visible.
-
-Tomorrow we start the model from field_detail, and I'll walk you through that and the synthetic data then. Send me the counts after each run and I'll help you check them.
+The same steps are saved as he-overlap-analysis-one-day-steps.md in your folder and in Project-ARIA, replacing the earlier version. You are on step 1 now. Send the prompt and tell me the row count.
