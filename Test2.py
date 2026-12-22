@@ -1,3 +1,35 @@
+
+
+This workbook has three sheets, cat_em_member, cat_em_claims and cat_qi, with the same columns.
+
+1. Add a sheet "catalog_all" with all rows from the three sheets, one header row. Do not drop any row.
+
+2. Add three columns at the end of catalog_all: scope, scope_reason, repeat.
+
+   scope = in or out. Rules, in this order:
+   - All QI rows: in.
+   - EM rows from the Member CSV file (cat_em_member): out. Reason: "ACA only, not Medicare Advantage".
+   - EM claims rows where file_or_record is 00 Header or 01 Trailer: out. Reason: "file control record".
+   - EM claims rows from 20D Record or 40D Record: out. Reason: "dental, later phase".
+   - EM claims rows from 320, 330, 340, 350, 432, 433, 434 or 435: out. Reason: "repeated other-insurance record".
+   - EM claims rows whose field_name is a Record row, a KEY row or Filler: out. Reason: "control or filler".
+   - All other EM claims rows (100, 150, 20I, 20P, 40I, 40P, 310, 431): in.
+
+   repeat = yes or no, for EM rows with scope = in only. Compare field_name after trimming spaces and ignoring case. The first time a field_name appears, repeat = no. If the same field_name appears again in a later record, repeat = yes. For all other rows leave repeat blank.
+
+3. Add a sheet "entity_grid": one row per entity, with columns
+   entity, EM fields in scope (repeat = no), EM records, QI fields, QI files, note.
+   Count from catalog_all. Do not estimate.
+
+Do not change the three cat_ sheets.
+
+When done, tell me:
+- total rows in catalog_all
+- EM rows by scope_reason
+- EM rows with scope = in, split by repeat = no and repeat = yes
+- the entity_grid table
+
+^^^^^^^^^
 Step 1. Member CSV file
 
 1. Open Member_CSV_Layout_v2.6 from 01_specs_copies. (You have this open now.)
