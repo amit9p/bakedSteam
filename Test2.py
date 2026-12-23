@@ -1,1 +1,1 @@
-Got it, thanks. So same information, different shape: one string in Retro, separate fields in EM and QI. I'll mark those as needing a transformation in the workbook. I've asked Sneha about full vs reduced.
+Agreed. That's what I did for EM and QI yesterday, field by field with Claude, and it also flagged where a transformation is needed. I'll add the Retro layouts the same way and share the workbook with you for review.
