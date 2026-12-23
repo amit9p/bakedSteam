@@ -1,1 +1,10 @@
-Agreed. That's what I did for EM and QI yesterday, field by field with Claude, and it also flagged where a transformation is needed. I'll add the Retro layouts the same way and share the workbook with you for review.
+Do not change anything in this workbook. Just describe it.
+
+List every sheet, including hidden ones. For each sheet tell me:
+- the sheet name
+- what it describes (which file or record layout)
+- which products it applies to, if the workbook says
+- how many field rows it has
+- the column headers it uses
+
+Then tell me which sheets apply to Retro, and which of those describe claims, member or eligibility, and provider data.
