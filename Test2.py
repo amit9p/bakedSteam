@@ -1,31 +1,18 @@
-This workbook is an input file specification. I want a clean catalog of the fields that apply to Retro Review.
+This workbook has a sheet "catalog_all" with EM and QI fields, and a new sheet "cat_retro" with Retro fields in the same first 13 columns.
 
-Add one new sheet named "catalog". Do not change, clear or delete any existing sheet.
+1. Add all rows from cat_retro to the bottom of catalog_all. Do not change or remove any existing row in catalog_all.
 
-Read the fields from only these nine sheets:
-Chart Metadata, Encounter OCR Metadata, Encounter Metadata, Membership, Claims Data, Rendering Provider, Rendering Provider V2, Accepted Conditions, Disposition File.
+2. For the new Retro rows, fill the scope, scope_reason and repeat columns:
+   - Rows from "Rendering Provider": scope = out, scope_reason = "older provider layout, V2 is used".
+   - Rows from "Disposition File": scope = out, scope_reason = "pilot, not used by any client yet".
+   - All other Retro rows: scope = in, scope_reason blank.
+   - repeat: leave blank.
 
-Put one row per field, with these columns in this order:
-product, file_or_record, field_name, description, data_type, length, format, required, code_values, lob_applicability, entity, source_sheet, source_row
+3. In "entity_grid", add two columns to the right of the existing ones: "Retro fields in scope" and "Retro files". Count from catalog_all. If Retro has an entity that is not in the grid yet, such as "clinical record", add a row for it. Keep the existing numbers and formulas as they are.
 
-Values:
-- product = Retro
-- lob_applicability = all
-- file_or_record = the sheet name.
+Do not change cat_retro or any other sheet.
 
-How to map this spec's columns:
-- field_name = "Column Name"
-- description = "Data to represent". If "Comments" has text, add it after the description, starting with "Note:".
-- data_type = "Data Type"
-- length = "Max Length"
-- required = "Required ?", copied as written
-- format = a date or number pattern, if the Example or Comments column states one
-- code_values = the allowed values, if the Comments or Example column lists them. Otherwise blank.
-
-entity = one of: member, enrollment, claim header, claim line, diagnosis, procedure, provider, payer, pharmacy, lab, clinical record, control, other. Choose from the meaning of the field. Use "clinical record" for fields that describe the chart or encounter document itself, such as file name, document type or page count.
-
-Rules:
-- Copy field names and descriptions exactly as written. Do not reword.
-- If something is not stated in the spec, leave the cell blank. Do not guess.
-
-When done, tell me how many rows you wrote per file_or_record, and list any fields you were unsure about.
+When done, tell me:
+- total rows now in catalog_all
+- Retro rows by scope
+- the Retro counts per entity
