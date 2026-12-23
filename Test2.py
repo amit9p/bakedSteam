@@ -1,1 +1,1 @@
-Thanks Yelena, that helps a lot. So claims are the common piece across all three. Could you share the Retro layout with the 25 fields? I'll add it to the EM and QI overlap workbook and send you the first pass to review.
+Thanks Yelena, that helps. So claims are the common piece across all three. I see the two Retro files in the SharePoint folder, I'll add them to the EM and QI overlap workbook and send you the first pass to review.
