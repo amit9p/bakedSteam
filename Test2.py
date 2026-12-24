@@ -1,5 +1,5 @@
-Hi Yelena, I've compared the input fields of EM, QI and Retro from the specs, to see what is common across the three. The workbook is here: [link].
+Thanks Yelena, I agree on all three.
 
-Could you review the matches? I used Claude to pair up the fields. Most look solid, but some are marked medium or low confidence, and I'd like your view on whether those are right. You can filter the confidence column in field_detail and field_detail_retro.
-
-The README tab explains the tabs and labels, and overview has the summary. It is a first draft.
+1. The match is at field level from the specs, so it doesn't say the values agree across sources. I'll mark the matches where the Retro field comes from a chart or encounter file as "confirm with product".
+2. I'll add which Retro product uses each file.
+3. I'll add a required-only view. One question: the EM spec has no required flag for many fields, and Retro uses codes C, S and O without a definition. Do you know how to read those, or should I ask John and Sneha?
