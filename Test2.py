@@ -1,16 +1,26 @@
-Work in "field_detail_retro" and "overview". Our scope is Medicare Advantage.
+Add a new sheet named "README" and make it the first tab. Then move "overview" to be the second tab. Do not change the contents of any other sheet.
 
-Part 1. In field_detail_retro, add two columns at the end: ma_applicable and ma_note. Do not change existing columns except gap_type as described below.
-- Read each row's Retro description. Set ma_applicable = no when the spec says the field is left blank or not used for MA or Medicare, is for ACA, HHS or Commercial only, or is unused or obsolete. Put the spec's wording in ma_note.
-- Otherwise ma_applicable = yes and ma_note blank.
-- For rows where ma_applicable = no and gap_type = real gap, change gap_type to "not used for MA".
+On README, in plain short sentences:
 
-Part 2. On overview, in the Retro section:
-- Tables F and G: add a column "not used for MA" that counts rows with ma_applicable = no. Real gap should now count only rows with gap_type = real gap.
-- in EM % and in QI %: leave rows with ma_applicable = no out of both the top and the bottom of the division, as well as document handling and placeholder.
-- Table H: leave out rows with ma_applicable = no.
-- Table I: leave out a common_name if its Retro row has ma_applicable = no.
-- Add one line to Assumptions: "Retro fields the spec marks as ACA only, or unused, are excluded for Medicare Advantage."
-Do not change Tables A to E.
+1. Title: "EM, QI and Retro input overlap: first pass (DRAFT)". One line under it: "Built from the specs with Claude. Matches are not yet reviewed. Scope: Medicare Advantage, HEDIS."
 
-When done, list the rows you marked ma_applicable = no, and show Table F before and after.
+2. A table "What each tab is", one row per tab in the workbook, with a one-line description.
+
+3. A table "What the labels mean", with one line and one example each for:
+   Common, Derivable, QI only, real gap, extra slot, placeholder, file control,
+   All three, Retro and EM, Retro and QI, Retro only, document handling, not used for MA,
+   confidence (high, medium, low), scope (in, out).
+   Take the examples from rows that are in the detail sheets.
+   For "not used for MA", say it covers fields the Retro spec marks as ACA only, unused, or not used by Retro Review.
+
+4. "How to review":
+   - Start with overview.
+   - In field_detail and field_detail_retro, filter confidence on low and medium first.
+   - To correct a row, change its status or gap_type. The overview numbers update by themselves.
+   - Add comments in the note or reason column.
+
+5. "Specs used": the file name and version of each spec, taken from the catalog sheets.
+
+6. "Known limits": copy the Assumptions lines from overview. Add: "In Table F, the 'not used for MA' column overlaps the other columns, so a row does not add up to its total."
+
+Keep it to one screen if possible.
