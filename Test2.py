@@ -11,4 +11,6 @@ Part 2. On overview, in the Retro section:
 - Table H: leave out rows with ma_applicable = no.
 - Table I: leave out a common_name if its Retro row has ma_applicable = no.
 - Add one line to Assumptions: "Retro fields the spec marks as ACA only, or unused, are excluded for Medicare Advantage."
-Do not c
+Do not change Tables A to E.
+
+When done, list the rows you marked ma_applicable = no, and show Table F before and after.
