@@ -1,3 +1,6 @@
+HE_Spec_Catalog_v0.1_DRAFT_2026-12-24.xlsx
+
+
 Fill in "Specs used" on README with these:
 
 - EM claims: CSV_Medical_with_Dental_1.5.3.41, version 1.5.3.41
