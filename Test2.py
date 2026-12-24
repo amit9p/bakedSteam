@@ -1,3 +1,7 @@
+Hi Yelena, the first pass of the overlap analysis is ready for EM, QI and Retro. I put it in the Health Enablement folder under Overlap Analysis: [link]. The README tab explains the tabs and labels, then start with overview. The rows marked medium or low confidence in field_detail and field_detail_retro are the ones I'd most like you to check. It's from the specs only, and still a draft.
+
+
+
 HE_Spec_Catalog_v0.1_DRAFT_2026-12-24.xlsx
 
 
