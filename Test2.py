@@ -1,69 +1,26 @@
-Talking notes
+Build export sheets for a Databricks demo. Do not change any existing sheet.
 
-Open (one sentence).
+1. Sheet "em_layout": one row per field of the EM claims spec, for the records that have scope = in on "catalog_all" (100, 150, 20I, 20P, 40I, 40P, 310, 431). Keep the spec order.
+Columns:
+- record_type: the short code, such as 150 or 20P.
+- field_position: 1, 2, 3 and so on within the record, in spec order. Count every field of that record, including ones marked out of scope, so the position matches the real file.
+- field_name: exactly as in catalog_all.
+- description, data_type, length, format, required, code_values, entity, scope: as in catalog_all.
+- fixed_value: the code value when the spec gives exactly one fixed value for the field. Otherwise blank.
+- is_field: no for rows that are titles or notes and not a field in the file. Otherwise yes.
+- is_record_key: yes for fields that identify the record type or link the record to its claim or service line, such as the record key, claim number or line number. Otherwise no.
+- generator: a hint for making test values. Use one of: record_type, claim_id, line_number, member_id, person_last_name, person_first_name, date, gender, npi, tax_id, diagnosis_code, procedure_code, revenue_code, place_of_service, bill_type, amount, units, state, zip, city, address, fixed, text, blank. Use fixed when fixed_value is filled. Use blank for optional fields that model_v0_1 does not use. Use text only for required fields that fit nothing else.
 
-"This is the reference demo I'm building in Databricks. It is claims only, as you suggested, and it follows the medallion layers."
+2. Sheet "em_inbound_map": one row per pair of EM field and model column, taken from the "EM source" column of "model_v0_1". Split the cells that list several sources.
+Columns: model_table, model_column, record_type, field_name (must match em_layout exactly), field_position (from em_layout), source_priority, rule, rule_arg, em_transform (the text from model_v0_1), criticality_EM, note.
+- source_priority: 1, 2, 3 when one model column has several sources in the same record type. 1 is the preferred one. Say why in note.
+- rule: one of copy, date, int, decimal, slot, lookup_code, other. Use slot for repeating code slots that become rows, with the slot number in rule_arg. Use other when the transform needs logic that is not on this list, and explain in note.
 
-Walk the picture, left to right.
+3. Sheet "em_layout_summary" with these small tables:
+- per record_type: total rows, rows with is_field = yes, rows mapped to the model.
+- per record_type: the field names with is_record_key = yes.
+- em_inbound_map rows by model_table and rule.
+- number of model columns with more than one source in the same record type.
+- mappings whose field_name was not found in em_layout.
 
-Point at 	Say
-Source 	"The notebook makes a test EM claims file. The data is made up: 61 claims for 20 members, with six of the EM record types."
-Bronze 	"The file is loaded exactly as it is, one row per line. This is the ingest-once step."
-Silver 	"The lines are sorted into the claim tables of the common model. Dates are fixed, and the diagnosis slots become rows. Each row keeps where it came from."
-Quality checks 	"Ten rules run on the silver tables. I planted three bad records in the test file, and the checks find them."
-Gold 	"The same silver tables feed two outputs. Retro gets one row per claim with the codes joined in one field. QI gets one row per service line with the codes in slots."
-Lineage strip 	"All tables are Delta tables in Unity Catalog, so Databricks draws the lineage itself."
-
-Her three questions.
-
-She asked 	Say
-Prerequisites 	"Only my access to the dev workspace and my own schema. No client data and no Lakehouse access is needed."
-Related to the data lake? 	"Same platform and same table format as the Lakehouse, but it does not read or write Lakehouse data. It uses made-up data in my dev schema."
-Medallion? 	"Yes. Raw is bronze, the common model is silver, and the product outputs are gold."
-
-Close.
-
-"It shows the pattern, not a production design. Using real Lakehouse data would be the next stage, after we get the direction from Nikhil and Surya."
-
-Be open about where it stands
-
-If you haven't run it in Databricks yet, add: "The notebook is written and tested outside Databricks. I'm running it in the workspace today."
-
-Two questions she may ask
-
-Question 	Answer
-"Where would the common model sit in the real Lakehouse?" 	"I'd expect the silver layer, but that is a decision for the Lakehouse team and Nikhil."
-"Why only claims?" 	"Because claims is the part that fits all three products. Member and enrollment need their own sources."
-
-=========///////
-Option A. You have time to run the notebook before the connect
-
-It takes about 15 minutes.
-
-1. In Databricks, import he_claims_demo_notebook.py into your workspace folder.
-2. Attach it to compute.
-3. Run the cells one by one, top to bottom.
-
-Then you can show her three things:
-
-Show 	Where 	Say
-The tables 	Catalog > your catalog > amit_prasad > tables starting with he_demo_ 	"These are the ten tables the demo created."
-The lineage graph 	Click he_demo_out_retro_claims_data > Lineage tab > "See lineage graph" 	"Databricks recorded this by itself. The raw table feeds the model tables, and they feed the output."
-One claim followed through 	The last cell of the notebook 	"Here is one claim in the file, in the model, and in both outputs."
-
-The lineage graph can take a few minutes to appear after the run. So run the notebook at least 15 minutes before the call, and check that the graph shows.
-
-Option B. No time before the connect
-
-Show only the medallion picture, and say:
-
-"The notebook is written and tested outside Databricks. I'm running it in the workspace today, and I'll send you a screenshot of the Unity Catalog lineage after."
-
-That is a perfectly good answer. She asked to understand the plan and the prerequisites, not to see a finished demo.
-
-If something fails while running
-
-Don't try to fix it live in the call. Take a photo of the error and send it to me. The most likely cause is a permission on your schema, which is quick to sort out.
-
-What time is the connect? That tells us which option is realistic.
-
+Do not invent fields. Put any doubt in note. When done, show me em_layout_summary.
